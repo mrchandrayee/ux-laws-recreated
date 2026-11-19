@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050b16" />
+  <title>UX Laws in Action</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="stage">
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <button class="icon-btn" id="prev" aria-label="Previous slide" title="Previous">←</button>
+      <div class="progress" id="progress" aria-label="Slide progress"></div>
+      <button class="icon-btn" id="next" aria-label="Next slide" title="Next">→</button>
+    </header>
+    <section class="content" id="content" aria-live="polite"></section>
+    <footer class="footer"><span class="dot"></span> UX LAWS IN ACTION <span class="footer-sep">·</span> INTERACTIVE RECREATION</footer>
+    <div class="keyboard-hint">USE ← → KEYS TO NAVIGATE</div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
